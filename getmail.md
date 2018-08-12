@@ -1,3 +1,6 @@
+getmail - retrieve messages from one or more POP3, IMAP4, or SDPS mailboxes and deliver to a maildir, mboxrd-format mbox file, or external MDA
+****
+
     [retriever]
     type = SimpleIMAPSSLRetriever
     server = imap.server.tld
