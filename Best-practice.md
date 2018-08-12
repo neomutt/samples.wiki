@@ -28,3 +28,11 @@ The setup below can be used when you prefer to use the native IMAP and SMTP Supp
     macro	pager	<F5>	"<modify-tags-then-hide> -inbox"
     macro	index	<F8>	"<vfolder-from-query>"
     macro	index	X	<change-vfolder>?
+
+# getmails procmail notmuch 
+* [[get your mails from a POP3 / IMAP|getmail]]
+* [[Sort your mails|procmail]]
+* [[index your mails|notmuch]]
+
+
+    macro index G "!getmails;notmuch new; notmuch tag --batch --input=$HOME/.notmuch-tagging\n"
