@@ -1,3 +1,6 @@
+procmail - autonomous mail processor
+****
+
     DATE_YEAR_MONTH=`date +'%Y-%m'`
     MAILDIR=$HOME/.maildir
     PMDIR=$HOME/.procmail
