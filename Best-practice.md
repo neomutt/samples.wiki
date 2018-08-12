@@ -1,5 +1,6 @@
 # IMAP 
 ## Neomutt's IMAP / SMTP Setup
+The setup below can be used when you prefer to use the native IMAP and SMTP Support of neomutt.
 
     set realname                 = "Your Name"
     set from                     = "Your E-Mail address"
@@ -12,6 +13,18 @@
 
     set smtp_url                 = "smtp://$imap_user:$imap_pass@smtpserver:port"
 
+
     set record                   = "=Sent Items"
     set postponed                = "=Drafts"
     set trash                    = "=Trash"
+
+## notmuch 
+
+    set nm_default_uri = "notmuch:///home/user/.maildir"
+    set nm_record = yes
+    set nm_record_tags = "-inbox,sent,local"
+
+    macro	index	<F5>	"<modify-tags-then-hide> -inbox"
+    macro	pager	<F5>	"<modify-tags-then-hide> -inbox"
+    macro	index	<F8>	"<vfolder-from-query>"
+    macro	index	X	<change-vfolder>?
