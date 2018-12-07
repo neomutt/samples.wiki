@@ -7,3 +7,9 @@ Welcome to the samples wiki for neomutt!
 * [[procmail|procmail]]
 * [[notmuch|notmuch]]
 
+# Configuration
+
+* https://github.com/neomutt/samples/blob/master/config/neomuttrc-imap-example
+* https://github.com/neomutt/samples/blob/master/config/neomuttrc-example
+
+
