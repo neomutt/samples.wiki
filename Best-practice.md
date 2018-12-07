@@ -18,6 +18,8 @@ The setup below can be used when you prefer to use the native IMAP and SMTP Supp
     set postponed                = "=Drafts"
     set trash                    = "=Trash"
 
+You can find an example of an IMAP Setup here: https://github.com/neomutt/samples/blob/master/config/neomuttrc-imap-example
+
 ## notmuch 
 
     set nm_default_uri = "notmuch:///home/user/.maildir"
